@@ -1,4 +1,5 @@
 ﻿<Solution>
-  <Project Path="Tests.csproj" />
-  <Project Path="ScriptAssembly.csproj" />
+  <Project Path="PlayModeTestTeaching.csproj" />
+  <Project Path="Scripts.csproj" />
+  <Project Path="TestEditTeaching.csproj" />
 </Solution>
